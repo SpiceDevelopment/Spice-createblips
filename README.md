@@ -1,3 +1,11 @@
+حياكم الله 
+
+
+
+جميع الحقوق تابعه الى Spice Development الله لايوفق الي يحذفه
+
+الدسكورد : https://discord.gg/2q5KKU4YMG
+
 Command - 
 
 /createblips
